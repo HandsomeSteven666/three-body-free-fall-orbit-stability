@@ -1,2 +1,13 @@
-# three-body-free-fall-orbit-stability
-A Collision-Free Free-Fall Three-Body Periodic Orbit with Certified Reduced Linear Stability
+# A Collision-Free Free-Fall Three-Body Periodic Orbit with Certified Reduced Linear Stability
+
+**Xiuzhi Yang · December 2026**
+
+For Newtonian masses \((1,3/4,1/2)\), the H2 orbit is an **exact collision-free periodic trajectory** with all three bodies simultaneously at rest at two instants. Its four nontrivial Floquet multipliers at fixed energy and zero angular momentum are distinct and on the unit circle after symmetry reduction. This is reduced **linear** stability, not nonlinear Lyapunov or KAM stability. We certify an orbit and its spectrum, not a least period or a theorem for all masses.
+
+- [English paper](paper.pdf) · [LaTeX source](paper.tex)
+- [Detailed proof in Chinese](proof-details-zh.md) · [Certificate figure](certificate-summary.png)
+- [Reproduction guide](REPRODUCE.md) · [Source, interval records and machine-readable certificate](h2-reproducibility.zip)
+
+The numerical H2 orbit, including the numerical stability observation, is due to Ivan Hristov and was published as numerical data in [Steve Trettel's archive](https://github.com/stevejtrettel/choreographies/blob/4232fd434bc9cea2e062cbb233e37c54b5c82385/slop/prototypes/floquet/ivan-342.json). The contribution here is the interval certification. The paper has not been peer reviewed.
+
+**AI assistance.** ChatGPT was used to assist the derivations.

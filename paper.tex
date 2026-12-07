@@ -1,0 +1,192 @@
+\documentclass[11pt]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A Collision-Free Free-Fall Three-Body Periodic Orbit with Certified Reduced Linear Stability},pdfauthor={Xiuzhi Yang}}
+\newcommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\title{A Collision-Free Free-Fall Three-Body Periodic Orbit with Certified Reduced Linear Stability}
+\author{Xiuzhi Yang}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a computer-assisted proof of a collision-free Newtonian periodic
+orbit on which three bodies of masses 1, 3/4 and 1/2 are simultaneously
+at rest at two instants per period. A validated 150-segment
+multiple-shooting calculation certifies the orbit. The same calculation
+encloses its reduced Floquet spectrum: the four multipliers remaining
+after fixing energy and zero angular momentum and removing the
+symmetries are distinct and on the unit circle. This establishes reduced
+linear stability, not nonlinear stability. The numerical H2 orbit and
+its numerical stability observation are due to Ivan Hristov.
+\end{abstract}
+\section{Result}\label{result}
+
+Take \(G=1\), \((m_1,m_2,m_3)=(1,3/4,1/2)\), and consider the planar
+Newtonian three-body problem. There exists a noncollinear initial
+configuration \(q_1=(-1/2,0)\), \(q_2=(1/2,0)\), and \(q_3=(x_*,y_*)\),
+with all velocities zero, that lies on an exact labeled periodic orbit.
+This orbit is collision-free for every real time and reaches a second
+all-rest state after half a period. From the interval certificate, with
+outward rounding, \[
+\begin{aligned}
+x_* &\in [-0.08554112710844177483084,-0.08554112710844177482888],\\
+y_* &\in [0.002711297339438431434909,0.002711297339438431436629],\\
+T_* &\in [18.26154885199921885102,18.26154885199921885486].
+\end{aligned}
+\] The normalized shooting root is unique in its certified box. Neither
+the intervals' midpoints nor the discovery data are asserted to be exact
+initial conditions. We do not claim that \(T_*\) is the least period.
+
+The return map at fixed energy and zero angular momentum, after removing
+translation, rotation and time phase, has four distinct unit-modulus
+eigenvalues. Its linear iterates are therefore bounded. The result
+persists in a nonquantified open neighborhood of the two mass ratios. It
+does not establish nonlinear Lyapunov stability, boundedness of the
+unreduced linear system, or existence at every positive mass triple.
+
+Li and Liao {[}1{]} give a numerical catalogue of free-fall periodic
+orbits. This paper certifies the H2 numerical orbit attributed to Ivan
+Hristov in Steve Trettel's public archive {[}2{]}. Reordering the first
+two bodies and dividing the listed masses \((3,4,2)\) by four gives the
+mass convention used here; at fixed initial length the period doubles.
+No priority is claimed for the numerical discovery.
+
+\section{Exact regularization and two brake
+states}\label{exact-regularization-and-two-brake-states}
+
+After translation reduction use \(A=q_1-q_2\), \(B=q_3-q_1\), with
+\(H=T-U\), \[
+G_m^{-1}=\begin{pmatrix}7/3&-1\\-1&3\end{pmatrix},
+\qquad U=\frac3{4|A|}+\frac1{2|B|}+\frac3{8|A+B|}.
+\] For two complex coordinates \(x_1,x_2\), put \(z_{12}=2ix_1x_2\),
+\(z_{31}=x_1^2+x_2^2\), and \(z_{23}=i(x_1^2-x_2^2)\). Then the position
+map \(\Phi=(A,B)=(z_{12}^2,z_{31}^2)\) satisfies \(z_{23}^2=-(A+B)\).
+Set \(r_{ij}=|z_{ij}|^2\) and \(\Pi=\prod_{ij}r_{ij}\). The exact real
+Jacobian determinant is \(256\Pi\). With the canonical cotangent lift,
+\(K=\Pi(H-E)\) is polynomial in real coordinates, with the physical
+clock \(dt/ds=\Pi>0\) where the orbit has no collisions. On \(K=0\) the
+canonical regularized and physical flows differ only by this positive
+time change. The supplement gives the explicit polynomial and rational
+identity checks. Symmetric regularization and reduction are treated in
+{[}3{]}.
+
+Start at \(x_1=w,\ x_2=(2w)^{-1}\), fix momenta to zero, and set
+\(E=-U\). This makes \(A=-1\) and \(K=0\) exactly. The three terminal
+conditions set both components of \(\xi_1\) and the real component of
+\(\xi_2\) to zero. The conserved angular momentum \[
+L_u=\operatorname{Im}(\overline{x_1}\xi_1+\overline{x_2}\xi_2)=4L
+\] is initially zero, so at the endpoint it gives
+\(\operatorname{Re}(x_2)\operatorname{Im}(\xi_2)=0\). The certificate
+bounds \(\operatorname{Re}(x_2)\) away from zero (approximately
+\(0.64734034\)). All bodies are therefore again at rest. Time reversal
+supplies the second half of the orbit, without any body permutation or
+covering-sheet jump.
+
+\section{Validated shooting and collision
+exclusion}\label{validated-shooting-and-collision-exclusion}
+
+The extended real ODE has eight canonical coordinates plus \(t'= \Pi\)
+and \(E'=0\); the integrator also propagates the required variational
+columns. In each step it checks the strict interval inclusion
+\(Z_0+[0,h]f(B)\subset\operatorname{int}B\) for the prior enclosure
+\(B\). A first-exit argument then keeps each exact flow in \(B\), so the
+normalized Taylor coefficients give the componentwise enclosure \[
+\varphi_h(Z_0)\subset\sum_{k<N}c_k(Z_0)h^k+c_N(B)h^N.
+\] Evaluating it on complete time slabs, with dyadic subdivision, gives
+the conservative continuous lower bounds
+\(0.42638068,\ 1.1076904\times10^{-13},\ 1.5448024\times10^{-7}\) for
+the three distances in order \(12,31,23\) on the full first half-period.
+These are bounds, not approximations of the actual minimum distances.
+Time reversal and periodic continuation cover the entire real axis.
+
+The 150 segments have lengths \(\alpha_j\sigma\), with exact positive
+rational \(\alpha_j\) summing to one. The two initial shape parameters,
+the half-duration \(\sigma\), and 149 internal ten-dimensional nodes
+give 1493 unknowns. The residual \(F\) consists of the matching
+equations and the three terminal conditions. Its Jacobian includes the
+duration column from \(\alpha_jf(\varphi_{\alpha_j\sigma}(Z_j))\). For a
+fixed dyadic preconditioner \(C\), box \(\mathcal B\) of radius \(\rho\)
+centered at \(\widehat z\), interval error row sums \(q_i\), and center
+correction bounds \(\eta_i\), the computation gives \[
+\|I-CDF(\mathcal B)\|_\infty<3.64\times10^{-10},
+\quad \|CF(\widehat z)\|_\infty<1.28\times10^{-32},
+\quad \max_i(\eta_i+q_i\rho)/\rho<4.92\times10^{-10}.
+\] Thus the map \(z-CF(z)\) takes the box strictly into itself and
+contracts. The first bound also makes \(C\) invertible, so its unique
+fixed point is a true shooting root and all matched segments belong to
+the same exact trajectory.
+
+\section{Reduced linear stability}\label{reduced-linear-stability}
+
+A separate first-segment calculation propagates eight canonical
+directions at fixed energy (\(\delta E=\delta t=0\)), unlike the initial
+shape derivatives for shooting. The resulting linear multiple-shooting
+calculation encloses the canonical half-flow matrix \(F_{1/2}\) at the
+exact root. With \(R=\operatorname{diag}(I_4,-I_4)\) and the canonical
+symplectic matrix \(J\), time reversal and symplecticity give \[
+M=R F_{1/2}^{-1} R F_{1/2}=R(-J F_{1/2}^{\top}J)R F_{1/2}.
+\] The commuting energy and angular-momentum differentials are
+independent at the brake state: the first is a nonzero position
+differential by homogeneity of the Newton potential and the second is a
+nonzero momentum differential. Their Hamiltonian fields span a fixed
+isotropic space \(W\). The symplectic flag \(W\subset W^\perp\) gives
+four unit factors in the unreduced characteristic polynomial and the
+reduced map on \(W^\perp/W\), without assuming that the four unit
+factors are semisimple. The cotangent lift and positive time change
+conjugate the reduced regularized and physical return maps.
+
+If \(u,v\) are the sums of the two reciprocal pairs of remaining
+multipliers, then \(u,v\) are roots of \(P(z)=z^2-az+b\), with
+\(a=\operatorname{tr}M-4\) and \(b=(a^2-\operatorname{tr}(M^2))/2\). The
+enclosures are \[
+\begin{array}{c|c}
+a & [0.91501313002104,\ 0.91501349088238]\\
+b & [-1.9868956254561,\ -1.9855757863463]\\
+a^2-4b & [8.7795521734842,\ 8.7848321903330]\\
+P(2) & [0.18307739277846,\ 0.18439795361232]\\
+P(-2) & [3.8431306345852,\ 3.8444511954192].
+\end{array}
+\] The discriminant is positive, the mean of the roots lies between
+\(-2\) and \(2\), and both endpoint values are positive. Hence the two
+roots are distinct and strictly inside \((-2,2)\). The equations
+\(\lambda^2-u\lambda+1=0\) and \(\lambda^2-v\lambda+1=0\) yield four
+distinct eigenvalues on the unit circle. The shooting Jacobian is
+nonsingular; the local implicit-function theorem and the strict
+collision and spectral inequalities give the mass-ratio continuation.
+
+\section{Reproducibility}\label{reproducibility}
+
+The archive contains the independent polynomial implementation, exact
+numerical centers, 301 recorded local enclosures, and the final
+certificate. The local computations used 256-bit Arb arithmetic and the
+final algebraic gates used 512 bits. Replaying the recorded enclosures
+and regenerating them from scratch are different tests; the accompanying
+instructions explain both. This manuscript has not been peer reviewed.
+
+\section{AI assistance}\label{ai-assistance}
+
+ChatGPT was used to assist the derivations.
+
+\section{References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  X. Li and S. Liao. Collisionless periodic orbits in the free-fall
+  three-body problem. New Astronomy 70 (2019), 22--26.
+  \href{https://doi.org/10.1016/j.newast.2019.01.003}{DOI:
+  10.1016/j.newast.2019.01.003}.
+\item
+  I. Hristov (numerical data), archived by S. Trettel. H1/H2 numerical
+  data, November 2026.
+  \href{https://github.com/stevejtrettel/choreographies/blob/4232fd434bc9cea2e062cbb233e37c54b5c82385/slop/prototypes/floquet/ivan-342.json}{Pinned
+  source}.
+\item
+  R. Moeckel and R. Montgomery. Symmetric regularization, reduction and
+  blow-up of the planar three-body problem.
+  \href{https://arxiv.org/abs/1202.0972}{arXiv:1202.0972}.
+\end{enumerate}
+
+\end{document}
