@@ -11,3 +11,7 @@ For Newtonian masses \((1,3/4,1/2)\), the H2 orbit is an **exact collision-free 
 The numerical H2 orbit, including the numerical stability observation, is due to Ivan Hristov and was published as numerical data in [Steve Trettel's archive](https://github.com/stevejtrettel/choreographies/blob/4232fd434bc9cea2e062cbb233e37c54b5c82385/slop/prototypes/floquet/ivan-342.json). The contribution here is the interval certification. The paper has not been peer reviewed.
 
 **AI assistance.** ChatGPT was used to assist the derivations.
+
+## Lean verification checkpoint — 24 December 2026
+
+[Source and reproduction instructions](lean-work-in-progress/checkpoints/2026-12-24/README.md). This is an explicitly incomplete intermediate formalization; it does not certify the complete theorem. The original manuscript and numerical materials are unchanged.
