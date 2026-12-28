@@ -15,3 +15,7 @@ The numerical H2 orbit, including the numerical stability observation, is due to
 ## Lean verification checkpoint — 24 December 2026
 
 [Source and reproduction instructions](lean-work-in-progress/checkpoints/2026-12-24/README.md). This is an explicitly incomplete intermediate formalization; it does not certify the complete theorem. The original manuscript and numerical materials are unchanged.
+
+## Lean checkpoint — 28 December 2026
+
+[Stage 6 source-only checkpoint](lean-work-in-progress/checkpoints/2026-12-28-stage-6/README.md): sixteen complete local shooting segments, with the seventeenth still incomplete. This is an intermediate formalization, not a formal certificate for the entire theorem. Earlier manuscript and numerical materials are unchanged.
