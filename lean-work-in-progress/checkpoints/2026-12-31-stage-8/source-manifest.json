@@ -1,0 +1,526 @@
+{
+  "stage": 8,
+  "historical_kernel": "Lean 4.19.0 --trust=0 (historical successful checks; no fresh compilation in publication pass)",
+  "segments_complete": 24,
+  "segments_total": 150,
+  "segment25_prefix_rows": 296,
+  "row_total": 672,
+  "scalar_gates": 18944,
+  "scalar_total": 43008,
+  "raw_coefficient_archive_sha256": "98d8efea65169594e680597510bccabea2cf82ca9f8bd07104e5ec913cc99ea0",
+  "original_model_sha256": "aeff4be53f5aff8f4f88a459858d4b7c739158f1945ccdc6edd8625b931957f3",
+  "embedded_source_sha256": "080cb7803432e08f973ff443f1094f400689cc991c744ca9393d82abe7655f99",
+  "external_imports_not_included": [
+    "Seg25CenterP192JointCompact2187",
+    "SignedPairJet"
+  ],
+  "excluded": [
+    {
+      "file": "Seg25CenterP240JointAll2195.lean",
+      "reason": "Explicit pending failed source, omitted"
+    }
+  ],
+  "sources": [
+    {
+      "file": "sources/Seg25CenterActualGroup122192.lean",
+      "bytes": 676708,
+      "sha256": "85dee6412a3c3a73263d74b5826ef18cb078da0a3d08bed38f4a8a5883cc6a5c",
+      "historical_olean_sha256": "a5a67e0d6dbb3293668ab42d2a342a829026f12cee1f8a0abc9317da181896e4",
+      "historical_kernel_log_sha256": "795473424df7d13ed683e71c388289bce281e423f1f395db9d4182892293677d",
+      "historical_archive_sha256": "0a0b9ee47f9a317580c7807adcfef59769abc6e58473c74c4ddadccf75d64990",
+      "imports": [
+        "Seg25CenterActualSub192to1952192"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid12Sub12191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid12Sub22191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid12Sub32191' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound122187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterActualGroup132193.lean",
+      "bytes": 901465,
+      "sha256": "9c788c386da98bf22f85bdf733ab7b3f7ec923bb6ea2691e8e379b083aefaba7",
+      "historical_olean_sha256": "f6c0dcd6d1ee881090093f232eb72c695366c07db05cf1ad2707e88a41d1edb1",
+      "historical_kernel_log_sha256": "be9f27e2ca59c4809f9ce5dfb9688249050e9f4f8274e2b11352ba3d00f8b367",
+      "historical_archive_sha256": "b2294b8aa1ceaab878df7ec43f30a3d7fb4fb8029a10bf77df1b4dc7b0d03f52",
+      "imports": [
+        "Seg25CenterActualGroup122192"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid13Sub02191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid13Sub12191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid13Sub22191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid13Sub32191' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound132187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterActualGroup142195.lean",
+      "bytes": 904164,
+      "sha256": "a05dcfe6b862c20e1c2f989761c1da7ef2236043bf3c234972d9d729679f847c",
+      "historical_olean_sha256": "592b17a400885afb04bcf7baf28541f0742299808b2dde0cc339a0fff90109ca",
+      "historical_kernel_log_sha256": "4a962a3ae0cc24c4b0a177ceb4c8569c88c8202d14b8b07095ed3405b5a9999d",
+      "historical_archive_sha256": "6ebae3323e0d5c0860b9f9a083b0dcb13a15eaca809ac93729185b1163d2dce3",
+      "imports": [
+        "Seg25CenterP224JointAll2194",
+        "Seg25CenterActualGroup132193"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid14Sub02191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid14Sub12191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid14Sub22191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid14Sub32191' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound142187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterActualGroup152196.lean",
+      "bytes": 901938,
+      "sha256": "60b767b35f5abdda85fcc4073375bd11247d7e6207bfccc6b2dd34fabd47246f",
+      "historical_olean_sha256": "7edd5e4ff721fde01c3397bb59e85aef4ca552eb8ddf0ee29a1422a71c0e10a0",
+      "historical_kernel_log_sha256": "bbf016662ec8ff5c3137a4bc76e6ea54c85158d4b90f4adc35b88331505b5b94",
+      "historical_archive_sha256": "3cf3525d6f5f472b5db1ce48143d5fecdedfe9b763bd4418676a87ac27709bd5",
+      "imports": [
+        "Seg25CenterP240AppendJointAll2195"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid15Sub02191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid15Sub12191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid15Sub22191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid15Sub32191' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound152187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterActualSub192to1952192.lean",
+      "bytes": 227577,
+      "sha256": "55e00efa1abf688c611559fdd5f382481788676f1d939e1e91f774f7d448b023",
+      "historical_olean_sha256": "81285c6356f77ce5e2613a3a8adfe3f5d1f839c2eadac8348be5abacb4755c84",
+      "historical_kernel_log_sha256": "abe273b679caa4951040aaae8d95c4deeac8fcdc8f11a69158291eb4e1ababd8",
+      "historical_archive_sha256": "df1ee802a52b4146d4697767cb2f6ca8e914af122ddf5f0f7b3f516821f6d298",
+      "imports": [
+        "SignedPairJet"
+      ],
+      "historical_axiom_reports": [
+        "'H2.shiftSumPairDigitsLight2191_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.shiftPairValidLight2191_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.compactPairLight2191' depends on axioms: [propext]",
+        "'H2.Seg25Center.valid12Sub02191' depends on axioms: [propext]",
+        "'H2.Seg25Center.actualPairValid192to1952192' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP224JointAll2194.lean",
+      "bytes": 16206,
+      "sha256": "2993fcfbb0024e3e49362235d2ed1896355bf608c6cc953c6bfbcd1aab46d6d7",
+      "historical_olean_sha256": "088144bdd37af40b194f93e049aaaf6e5235e2955bc31a6b0da5d95d10e476f6",
+      "historical_kernel_log_sha256": "6802ade00befeeea708be8c286d19b2ec0fd18c091d199b42e9a16642ced3e1d",
+      "historical_archive_sha256": "fd421efab67cf75cbeff97bfe39cd9e166379e5134e3ad6c32b76deb8cff1c39",
+      "imports": [
+        "Seg25CenterP224JointFirst82194"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.P224.geom200Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar200Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom202Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar202Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom204Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar204Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom206Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar206Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom208Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar208Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom210Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar210Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom212Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar212Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom214Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar214Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom216Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar216Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom218Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar218Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom220Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar220Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom222Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar222Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP224JointFirst82194.lean",
+      "bytes": 13203,
+      "sha256": "40ed4def7ce46f8a0d60a99c99982cae291077bc19bd0e77269826af1b61d8d3",
+      "historical_olean_sha256": "cddfe5e3349a18cbaf6ac0a106b3dcab52f1d82bf91a28ee375f0bc7d36a9c7a",
+      "historical_kernel_log_sha256": "b08c06118c1f7a692d87ab1712df3e546772716823561366f5aebb0239fd5b7a",
+      "historical_archive_sha256": "fd22abe7a7265d1a46c439482729517885f9c37c24393414427ad32adaed3440",
+      "imports": [
+        "Seg25CenterP192JointCompact2187",
+        "Seg25CenterActualGroup132193"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.P224.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom192Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar192Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom194Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar194Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom196Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar196Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.geom198Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P224.scalar198Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP240AppendFirst22195.lean",
+      "bytes": 6959,
+      "sha256": "f766bd6121887297be162f14e45263d2882d798f72b90e0219dd53b882c8aac4",
+      "historical_olean_sha256": "2ae1b1d93daeb44486ec122850c7f2f3cddfe89f9da5777dc946b0c59861ab93",
+      "historical_kernel_log_sha256": "4ecd310607de19549e8467b8cb6a6319144fb0233ec2d1c88ede83f3012f2ef7",
+      "historical_archive_sha256": "e01961822462f3820c0b6563e902e1d3c0b4b9ce5a041bc3146d2dbfac43ed36",
+      "imports": [
+        "Seg25CenterActualGroup142195"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.P240.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.geom224Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalar224Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP240AppendJointAll2195.lean",
+      "bytes": 10121,
+      "sha256": "b30d35fa05eeaf66a36541c1bb531e86271b76dc9cc82b01ab5f5c3a6e406f16",
+      "historical_olean_sha256": "5f772dac154213ef65cdac961e35ca43fcc9f1583b2fd5f382112d418da7e300",
+      "historical_kernel_log_sha256": "61506f7c7371ff192700e6b12d87179d50058fea021a182808094503e74ba645",
+      "historical_archive_sha256": "ec1524a39871115b23aac0e39ffc5bc6f9a3e68b64283c7c387a17a1ad9148c1",
+      "imports": [
+        "Seg25CenterP240AppendFirst22195"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.P240.geom226Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalar226Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.geom228Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalar228Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.geom230Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalar230Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.geom232Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalar232Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.geom234Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalar234Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.geom236Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalar236Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.geom238Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalar238Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P240.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP256AppendJointAll2196.lean",
+      "bytes": 16884,
+      "sha256": "bf5a8c6bf3e6f9fff17b02896ba9fe9bb34aa0eee226801947c53be8e04e2067",
+      "historical_olean_sha256": "e77e84016a8c90f55c24421fc9ea6f0ea8fbe94169d7a1e38f935aa42134d4cd",
+      "historical_kernel_log_sha256": "9e4a6a238f79899041677fa2f606ebcdac798729dbe9578bdde987eab0994c6d",
+      "historical_archive_sha256": "5b2595fa391dee25d3cb717dcf4e1133b57dced78c7ec99aabd6c264ae1f1217",
+      "imports": [
+        "Seg25CenterActualGroup152196"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.P256.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geom240Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalar240Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geom242Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalar242Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geom244Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalar244Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geom246Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalar246Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geom248Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalar248Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geom250Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalar250Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geom252Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalar252Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geom254Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalar254Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P256.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP260AppendJoint2197.lean",
+      "bytes": 235187,
+      "sha256": "eb0d5012d8a80b9eade5f2c47bd8c6415ee29973e4188b936b6aae9a4a19f5e6",
+      "historical_olean_sha256": "4efb4eda33b2b641060dfc03d29cc5b5f652f0a59ef2056ff6bede2d7b72d147",
+      "historical_kernel_log_sha256": "1c08fab3e5db54275b790f8550d2e9e5b17b298fb89307338e9d432dddae763a",
+      "historical_archive_sha256": "39a7788ceefe02843707653d3f4a7455c9d1173cb9e41c4f4be11b871c96e2c0",
+      "imports": [
+        "Seg25CenterP256AppendJointAll2196"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid16Sub02197' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound16Sub02197' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.geom256Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.scalar256Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.geom258Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.scalar258Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P260.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP264AppendJoint2198.lean",
+      "bytes": 234177,
+      "sha256": "05059ae85a94e3dbbb3a52dc4d7ef6653e44b40b6ca5ef3ae0871455fd9d9cc8",
+      "historical_olean_sha256": "4ca21fd1a33294b5feb33e269661f7f5a4fb99a4f799754ec010b1af16b34957",
+      "historical_kernel_log_sha256": "ece0a3c1b820635f74652412379fd6a682a4bc0de4d6c8377ce1c7d87ace3e8c",
+      "historical_archive_sha256": "5077a0c8fcc1205ca5766a6642e1c9336e7e8df6d1460d53e1d4d5ffe1ada766",
+      "imports": [
+        "Seg25CenterP260AppendJoint2197"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid16Sub12198' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound16Sub12198' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.geom260Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.scalar260Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.geom262Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.scalar262Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P264.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP268AppendJoint2199.lean",
+      "bytes": 233651,
+      "sha256": "84cfd452dd690ce1190b4f6394d09b897d74e68fc856ca29c402be892265a0dc",
+      "historical_olean_sha256": "78d7149d28952078cb4a1ced08d29ad173b259bac5653ca6ae14833c5b6a7162",
+      "historical_kernel_log_sha256": "09e2ff9b539b0d2072ce06ad111a6d695de6a0f5e5bb37bf374d71499e1467aa",
+      "historical_archive_sha256": "78a39ec741685bcc367e4c643edf3e3c4f99c47f00e83bfc9fd7c0c7f4cd3798",
+      "imports": [
+        "Seg25CenterP264AppendJoint2198"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid16Sub22199' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound16Sub22199' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.geom264Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.scalar264Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.geom266Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.scalar266Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P268.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP272AppendJoint2200.lean",
+      "bytes": 234652,
+      "sha256": "e57be2a79331eaf4967f73edfb61944f4129b69882493896ffff03650a24a488",
+      "historical_olean_sha256": "84309e7c0697c9e82595b7e240a001d406c9ff0c337be015598a6e16fece088c",
+      "historical_kernel_log_sha256": "6bd71641045020f75eb5ff48fb01daa93f171f1b84d92d58fa84e67667acb9bb",
+      "historical_archive_sha256": "fe084ad91f01f376b019022d6e46a0deb2bfb5e894ce2f444971219cae9dab8a",
+      "imports": [
+        "Seg25CenterP268AppendJoint2199"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid16Sub32200' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound16Sub32200' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.geom268Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.scalar268Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.geom270Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.scalar270Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P272.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP276AppendJoint2201.lean",
+      "bytes": 235484,
+      "sha256": "354c87dc0e37def11eda2fa8dbb8ae609e3f903547727560511f3e1caa238f69",
+      "historical_olean_sha256": "82b42ad3287e9aff8d167a68e708ec9171135d684f1d5d2bf4519d935b4956f5",
+      "historical_kernel_log_sha256": "ff8f2bffc04c563027dc40cb16d1a437482935636e4b89d70a661bd15693c686",
+      "historical_archive_sha256": "556a9e5b8abd60926e439f0b88d7b1da4396949c11c12ded61d7b7f80d31c744",
+      "imports": [
+        "Seg25CenterP272AppendJoint2200"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid17Sub02201' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound17Sub02201' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.geom272Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.scalar272Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.geom274Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.scalar274Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P276.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP280AppendJoint2202.lean",
+      "bytes": 235765,
+      "sha256": "62aa40a7dbcd217d25f14b2412a3109c02203eafe3b42bd8942d303329bcea6a",
+      "historical_olean_sha256": "535bd5616f695c2fe5ff4983b319cb27a3f236d25cd4e971770724407a51b0b4",
+      "historical_kernel_log_sha256": "3b295ade2c6386dd3b5e0ccc100966236db2f67e50a0463f415b028a3a726389",
+      "historical_archive_sha256": "48e84071aba7d5f414270fef4d635f49bc20a746e55d3703c274c554d4925fee",
+      "imports": [
+        "Seg25CenterP276AppendJoint2201"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid17Sub12202' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound17Sub12202' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.geom276Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.scalar276Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.geom278Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.scalar278Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P280.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP284AppendJoint2203.lean",
+      "bytes": 234568,
+      "sha256": "0a9b265976d3de1329cf8feeccdea27112b88ae2ab7a72d037421583acf828e5",
+      "historical_olean_sha256": "c61229d07cb72deb27708b61819d533848b5f7db9115c8ab5fc175b4c8a10824",
+      "historical_kernel_log_sha256": "ea8133600757a66842f9e1e2358ee4e398c76eeaefe01daa533ced6a8ba00e28",
+      "historical_archive_sha256": "1e17b930695a84f5110ab2d36cfe85357c2b9fbb03ba53d9eebf4be4fe6bcc74",
+      "imports": [
+        "Seg25CenterP280AppendJoint2202"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid17Sub22203' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound17Sub22203' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.geom280Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.scalar280Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.geom282Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.scalar282Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P284.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP288AppendJoint2204.lean",
+      "bytes": 233728,
+      "sha256": "58b761509ee4e72b78479589aac9ad25b4b07e838f62476ae04c5de07a557012",
+      "historical_olean_sha256": "005e4d0ff072824768c2291a777026b98b2845bb3e3702392feb5ddcd8b32266",
+      "historical_kernel_log_sha256": "57a64104d19bae185b6172fb72da0e3a45b329fa66b4b30c0890d0f24136161b",
+      "historical_archive_sha256": "85087887683152415fe1c1277f50e993b0c62fce1776223d4f87bb67f70baf81",
+      "imports": [
+        "Seg25CenterP284AppendJoint2203"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid17Sub32204' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound17Sub32204' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.geom284Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.scalar284Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.geom286Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.scalar286Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P288.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP292AppendJoint2205.lean",
+      "bytes": 234567,
+      "sha256": "8d17f3a543399c75aaf9f78c90c2d7256867750c6d18049620ab1ec6267ce1c0",
+      "historical_olean_sha256": "647365c1d43ba1c5aa6339642ce5f4ff03d6d716d869a73dd339ede91a4c578a",
+      "historical_kernel_log_sha256": "ccca35df8d3670c1d610f7a0dd1c2417fcbd38e6f237fe5c3f1e5f2cabe8e507",
+      "historical_archive_sha256": "46382b94e95ac1ffff3e97caebb9a15e27ec099541431a39f1ebde12b7949766",
+      "imports": [
+        "Seg25CenterP288AppendJoint2204"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid18Sub02205' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound18Sub02205' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.geom288Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.scalar288Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.geom290Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.scalar290Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P292.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "sources/Seg25CenterP296AppendJoint2206.lean",
+      "bytes": 235006,
+      "sha256": "57e62198e942bbd9fec95fb920c6c54307f5dcd2ec4a58b5de04126dc16a7198",
+      "historical_olean_sha256": "cafe31073d68ec41c01e4dcaeef627c33ef4a19893c9a54f60636effc9ba1662",
+      "historical_kernel_log_sha256": "52007c40b65d8e2011755eee893b0748e061d958e007f50335641f246502f213",
+      "historical_archive_sha256": "a402b2c47c7b3ef322bd0cef16c4c6c834171f9d74ee28981f8611e5e6ede13d",
+      "imports": [
+        "Seg25CenterP292AppendJoint2205"
+      ],
+      "historical_axiom_reports": [
+        "'H2.Seg25Center.valid18Sub12206' depends on axioms: [propext]",
+        "'H2.Seg25Center.sound18Sub12206' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.rowAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.lengthAll2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.soundScalar2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.geomTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.scalarTransferred2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.geom292Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.scalar292Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.geom294Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.scalar294Split2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.geomAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'H2.Seg25Center.P296.scalarAllPrefix2187' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  ]
+}

@@ -23,3 +23,7 @@ The numerical H2 orbit, including the numerical stability observation, is due to
 ## Lean checkpoint — 30 December 2026
 
 [Stage 7 verified-source checkpoint](./lean-work-in-progress/checkpoints/2026-12-30-stage-7/README.md): 24 of 150 local shooting segments are complete; original segment 25 is partially certified through 192/672 geometry rows and 12,288/43,008 scalar gates. A separate 64-row raw coefficient audit is auxiliary only. The full formal orbit and stability theorem remains unfinished; this source increment does not contain every dependency.
+
+## Lean checkpoint — 31 December 2026
+
+[Stage 8 verified-source checkpoint](./lean-work-in-progress/checkpoints/2026-12-31-stage-8/README.md): 24 of 150 local shooting segments complete; original segment 25 now 296/672 source, geometry and length rows and 18,944/43,008 scalar gates. The 20 verified new Lean modules are archived with exact source hashes and historical verification provenance. This is a partial formalization, not a completed formal proof of the periodic orbit or reduced linear stability. The original manuscript and earlier materials remain unchanged.
